@@ -29,7 +29,7 @@ Example:
       use: {},
     }
 
-Command: npx playwright test section17.spec.js -config playwright.configsec17 --project=safari execution
+Command: npx playwright test section17.spec.js --config playwright.configsec17 --project=safari execution
 */
 
 

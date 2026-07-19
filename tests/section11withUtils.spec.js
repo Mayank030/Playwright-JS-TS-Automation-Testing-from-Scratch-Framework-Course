@@ -4,7 +4,7 @@
 // 60. Part 2 - Refactor API calls from utils folder and isolate from Web test logic
 
 const {test, expect, request} = require('@playwright/test');  
-const {APIUtils} = require('./utils/APIUtils')
+const {APIUtils} = require('../utils/APIUtils');
 
  
 const loginPayload = {userEmail:"skull03rush@gmail.com",userPassword:"Iamking@000"};

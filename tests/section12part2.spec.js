@@ -22,7 +22,7 @@ Note: Use * (regular expression) in the URL since the ID might be different for 
 */
 
 const {test, expect, request} = require('@playwright/test');  
-const {APIUtils} = require('./utils/APIUtils')
+const {APIUtils} = require('../utils/APIUtils')
 
  
 const loginPayload = {userEmail:"skull03rush@gmail.com",userPassword:"Iamking@000"};

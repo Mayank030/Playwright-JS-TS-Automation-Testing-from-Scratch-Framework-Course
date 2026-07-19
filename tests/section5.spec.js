@@ -21,7 +21,7 @@ It opens Playwright inspector which is also useful in debugging
 which asserts it to be false.
 */
 
-test('ui_controls', async({browser})=>
+test('@uiControls ui_controls', async({browser})=>
 {
     const context = await browser.newContext();
     const page = await context.newPage();
@@ -76,7 +76,7 @@ It ties the operation togther to run parallaly. It itters until the Promise stat
 */
 
 
-test.only('child_page_handling', async({browser})=>
+test('child_page_handling', async({browser})=>
 {
     const context = await browser.newContext();
     const page = await context.newPage();

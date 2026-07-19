@@ -42,7 +42,7 @@ But for ".allTextsContents", framework doesnot have any autowait mechanism, henc
 an empty array (because it might still be loading) as per Documetation.
 */
 
-test.only('inputfeild',async({browser})=>
+test('@uiControls inputfeild',async({browser})=>
 {
     const context = await browser.newContext();   
     const page = await context.newPage(); 
